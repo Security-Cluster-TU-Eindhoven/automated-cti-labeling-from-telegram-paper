@@ -1,0 +1,24 @@
+[
+  {
+    "message_id": "34153218",
+    "CATEGORY": ["UTILITY_AD"],
+    "SUPPLY_MODE": ["PRODUCT"],
+    "TOOL_TYPE": ["NONE"],
+    "DIGITAL_INFRASTRUCTURE": ["NONE"],
+    "DATA": ["LOGIN_CREDENTIALS"],
+    "ACCOUNT_TYPE": ["MESSAGING"],
+    "MAIN_CAPABILITY": "CREDENTIAL_ACCESS",
+    "OTHER_CAPABILITY": ["NONE"]
+  },
+  {
+    "message_id": "166473208",
+    "CATEGORY": ["UTILITY_AD"],
+    "SUPPLY_MODE": ["PRODUCT"],
+    "TOOL_TYPE": ["WALLET_DRAINER"],
+    "DIGITAL_INFRASTRUCTURE": ["NONE"],
+    "DATA": ["NONE"],
+    "ACCOUNT_TYPE": ["CRYPTO_EXCHANGE"],
+    "MAIN_CAPABILITY": "IMPACT",
+    "OTHER_CAPABILITY": ["NONE"]
+  }
+]
