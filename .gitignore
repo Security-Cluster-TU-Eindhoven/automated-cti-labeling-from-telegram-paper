@@ -1,0 +1,18 @@
+# Local environment configuration (copy of .env.example)
+.env
+
+# Experiment outputs written by the scripts
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments (the README uses venv/)
+venv/
+.venv/
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
